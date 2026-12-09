@@ -72,3 +72,122 @@ body {
     border: 0;
     white-space: nowrap;
 }
+
+.page-content {
+    width: 100%;
+    max-width: 58rem;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 48rem) {
+    .page-content {
+        margin: auto;
+    }
+}
+
+.signup-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2.6rem;
+    background-color: var(--color-white);
+}
+
+@media (min-width: 48rem) {
+    .signup-card {
+        max-width: 58rem;
+        flex-direction: row-reverse;
+        gap: 1.5rem;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem;
+        border-radius: 2rem;
+    }
+}
+
+.signup-card__image {
+    display: block;
+    width: 100%;
+    height: 17.5rem;
+    background-image: url('../assets/images/illustration-sign-up-mobile.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    overflow: hidden;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+@media (min-width: 48rem) {
+    .signup-card__image {
+        max-width: 25rem;
+        height: 37rem;
+        background-image: url('../assets/images/illustration-sign-up-desktop.svg');
+        background-size: cover;
+        background-position: center center;
+        border-radius: 1.25rem;
+    }
+}
+
+.signup-card__content {
+    padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+@media (min-width: 48rem) {
+    .signup-card__content {
+        padding: 0 2.625rem 0 2.625rem;
+        flex: 1;
+    }
+}
+
+
+.signup-card__title {
+    font-size: clamp(2.5rem, 3.5vw + 1.2rem, 3.5rem);
+    font-weight: 700;
+    margin-block-end: 1.625rem;
+}
+
+.signup-card__lead {
+    font-size: clamp(0.9375rem, 0.2vw + 0.89rem, 1rem);
+    font-weight: 400;
+    margin-block-end: 1.625rem;
+}
+
+.list-features {
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    margin-block-end: 2.5rem;
+}
+
+.list-features__item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: clamp(0.9375rem, 0.2vw + 0.89rem, 1rem);
+    line-height: 1.4;
+    color: var(--color-blue-700);
+}
+
+.list-features__item::before {
+    content: "";
+    display: inline-block;
+    flex-shrink: 0;
+    width: 1.3125rem;
+    height: 1.3125rem;
+    background-image: url('../assets/images/icon-list.svg');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    margin-top: 0.125rem;
+}
+
+.signup-card__form {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+
+.form__label {}
