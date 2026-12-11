@@ -79,16 +79,12 @@ body {
     max-width: 58rem;
     display: flex;
     flex-direction: column;
-}
-
-@media (min-width: 48rem) {
-    .page-content {
-        margin: auto;
-    }
+    margin: auto;
 }
 
 .signup-card {
     width: 100%;
+    min-height: 100dvh;
     display: flex;
     flex-direction: column;
     gap: 2.6rem;
@@ -98,6 +94,7 @@ body {
 @media (min-width: 48rem) {
     .signup-card {
         max-width: 58rem;
+        min-height: auto;
         flex-direction: row-reverse;
         gap: 1.5rem;
         justify-content: space-between;
@@ -187,7 +184,6 @@ body {
 .signup-card__form {
     display: flex;
     flex-direction: column;
-    flex-wrap: wrap;
 }
 
 .form__group {
@@ -268,6 +264,7 @@ body {
     display: flex;
     flex-direction: column;
     min-height: 100dvh;
+    margin: auto;
 }
 
 @media (min-width: 48rem) {
@@ -322,4 +319,28 @@ body {
 
 .is-hidden {
     display: none !important;
+}
+
+.attribution {
+    color: var(--color-white);
+    margin: 0 auto;
+    text-align: center;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.attribution a {
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.attribution a:hover,
+.attribution a:focus,
+.attribution a:focus-visible {
+    color: var(--color-grey);
+}
+
+.attribution a:active {
+    color: var(--color-grey);
+    opacity: 0.3;
 }
