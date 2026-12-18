@@ -246,15 +246,34 @@ body {
     border: none;
     border-radius: 0.5rem;
     cursor: pointer;
-    transition: background 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
 .button:hover,
-.button:focus {
-    background: var(--gradient-primary);
+.button:focus-visible {
     box-shadow: 0 1rem 2rem rgba(255, 98, 87, 0.4);
     outline: none;
 }
+
+.button:hover::before,
+.button:focus-visible::before {
+    opacity: 1;
+}
+
+
 
 .success-message {
     width: 100%;
